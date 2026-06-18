@@ -55,7 +55,3 @@ O sistema possui uma interface gráfica desenvolvida com **JFrame (Swing)**, con
 - POO (Programação Orientada a Objetos)  
 - DecimalFormat  
 - NetBeans (ou IDE compatível)
-
----
-
-## 📂 Estrutura do projeto
